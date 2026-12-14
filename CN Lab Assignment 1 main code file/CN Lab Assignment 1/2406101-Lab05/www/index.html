@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Java HTTP Server</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        img {
+            width: 300px;
+            border: 2px solid black;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Java HTTP Server From Scratch</h1>
+
+    <p>
+        This page is being served by a Java server
+        using raw TCP sockets.
+    </p>
+
+    <h2>Session Counter</h2>
+
+    <p>
+        The server keeps session information in RAM.
+    </p>
+
+    <form method="POST" action="/">
+        <input
+            type="text"
+            name="username"
+            placeholder="Enter your name"
+            required
+        >
+
+        <button type="submit">
+            Submit
+        </button>
+    </form>
+
+    <h2>Images</h2>
+
+    <p>PNG image:</p>
+
+    <img src="/image.png" alt="PNG image">
+
+    <p>JPEG image:</p>
+
+    <img src="/photo.jpg" alt="JPEG image">
+
+</body>
+</html>
+
+//Conclusion
+
+//In this program, I learned how to build a basic HTTP server from scratch using Java and TCP sockets. I understood how HTTP requests such as GET, HEAD, POST, and OPTIONS are processed and how files are served to a client. I also learned about session management using cookies, form-data processing, MIME types, and HTTP error responses. The program also demonstrates basic security by preventing path traversal and restricting the server to localhost. Overall, this exercise helped me understand the working of an HTTP server and web communication at a lower level.
